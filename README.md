@@ -1,0 +1,2 @@
+\[DEPRECATED] GaiaNet .NET library
+
